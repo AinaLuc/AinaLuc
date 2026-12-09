@@ -60,3 +60,5 @@ Open to **AI / LLM engineering** roles — especially products where the model i
 
 [![Email](https://img.shields.io/badge/luaina.mada@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:luaina.mada@gmail.com)
 [![GitHub](https://img.shields.io/badge/AinaLuc-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AinaLuc)
+
+<!-- profile -->
